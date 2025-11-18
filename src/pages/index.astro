@@ -1,0 +1,73 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="Shuting Chen — Home">
+  <section aria-labelledby="intro" style="display:flex; flex-wrap:wrap; gap:2rem; align-items:center; margin-top:1.5rem;">
+    <div style="flex:1 1 260px; min-width:240px;">
+      <img
+        src="/SCpic.jpg"
+        alt="Portrait of Shuting Chen"
+        width="260"
+        height="260"
+        style="border-radius:50%; max-width:100%; height:auto;"
+      />
+    </div>
+
+    <div style="flex:2 1 320px; min-width:260px;">
+      <h1 id="intro">Hello!</h1>
+      <h3>A Bit About Me</h3>
+      <p>
+        I’m Shuting Chen,&nbsp;
+        <ruby><rb>陈树廷</rb><rp>(</rp><rt>Chen Shu Ting</rt><rp>)</rp></ruby>,&nbsp;
+        an Electrical and Computer Engineering student at UC San Diego.
+        I’m passionate about embedded systems, circuit design, and
+        user-centered technology that bridges hardware and software.
+      </p>
+
+      <nav aria-label="Primary actions" style="display:flex; gap:0.75rem; margin-top:1rem; flex-wrap:wrap;">
+        <a href="/resume">Resume</a>
+        <a href="/projects">Projects</a>
+        <a href="/contact">Contact</a>
+      </nav>
+    </div>
+  </section>
+
+  <section aria-label="Interests" style="display:flex; gap:2rem; flex-wrap:wrap; margin-top:2rem;">
+    <div>
+      <h2>Hardware</h2>
+      <p>Interested in embedded systems, circuit design, and low-level architectures.</p>
+    </div>
+    <div>
+      <h2>Software</h2>
+      <p>Comfortable with C/C++, Java, Python, and building user-centered applications.</p>
+    </div>
+  </section>
+
+  <section style="margin-top:2rem;">
+    <label>
+      Graduation Progress:
+      <progress value="90" max="100">90%</progress>
+    </label>
+  </section>
+
+  <section style="margin-top:2rem;">
+    <h2>GitHub</h2>
+    <p>You can explore my code and projects on GitHub:</p>
+    <p>
+      <a href="https://github.com/X1aoshu" target="_blank" rel="noopener">
+        Visit my GitHub profile
+      </a>
+    </p>
+
+    <iframe
+      src="https://github.com/X1aoshu"
+      width="100%"
+      height="600"
+      title="GitHub Profile Preview"
+      style="border:1px solid #ddd; border-radius:4px;"
+    >
+    </iframe>
+  </section>
+</BaseLayout>
+

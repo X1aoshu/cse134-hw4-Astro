@@ -1,0 +1,93 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="Contact — Shuting Chen">
+  <header style="margin-top:1rem; margin-bottom:1.5rem;">
+    <h1>Contact</h1>
+    <p>Please watch the short clip and leave your message below.</p>
+  </header>
+
+  <section aria-labelledby="intro-video" style="margin-bottom:1.5rem;">
+    <h2 id="intro-video">Weekly Video</h2>
+    <video controls width="480" height="270">
+      <source src="/CSE167Video.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+    <p><small>(This is the video that I rendered in CSE167 at UCSD.)</small></p>
+  </section>
+
+  <section aria-labelledby="contact-form">
+    <h2 id="contact-form">Send a Message</h2>
+
+    <form action="https://httpbin.org/post" method="post" novalidate>
+      <input type="hidden" name="possible_bot" value="true" />
+
+      <fieldset>
+        <legend>Your Details</legend>
+
+        <p>
+          <label for="name">Name</label><br />
+          <input
+            id="name"
+            name="name"
+            type="text"
+            required
+            minlength="2"
+            maxlength="50"
+            pattern="[A-Za-z\\s]+"
+            placeholder="Your name"
+            autocomplete="name"
+          />
+        </p>
+
+        <p>
+          <label for="email">Email</label><br />
+          <input
+            id="email"
+            name="email"
+            type="email"
+            required
+            placeholder="you@example.com"
+            autocomplete="email"
+          />
+        </p>
+
+        <p>
+          <label for="phone">Phone</label><br />
+          <input
+            id="phone"
+            name="phone"
+            type="tel"
+            pattern="[0-9\\-\\+\\(\\)\\s]{7,20}"
+            placeholder="+1 (___) ___-____"
+            autocomplete="tel"
+          />
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Your Comments</legend>
+        <p>
+          <label for="msg">Comments</label><br />
+          <textarea
+            id="msg"
+            name="msg"
+            required
+            minlength="5"
+            maxlength="500"
+            rows="6"
+            cols="40"
+            placeholder="Write your comments here..."
+          ></textarea>
+        </p>
+      </fieldset>
+
+      <p><em>Please make sure your info is correct before submitting the form.</em></p>
+
+      <p>
+        <button type="submit">Send</button>
+      </p>
+    </form>
+  </section>
+</BaseLayout>
