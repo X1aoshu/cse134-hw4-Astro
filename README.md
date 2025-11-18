@@ -13,17 +13,41 @@ Inside of your Astro project, you'll see the following folders and files:
 ```text
 /
 ├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
+│   ├── SCpic.jpg
+│   ├── SCpic-480.avif
+│   ├── SCpic-720.avif
+│   ├── SCpic-960.avif
+│   ├── SCpic-1400.avif
+│   ├── SCpic-480.webp
+│   ├── SCpic-720.webp
+│   ├── SCpic-960.webp
+│   ├── SCpic-1400.webp
+│   ├── SCicon.png
+│   ├── ins.png
+│   ├── CSE167Video.mp4
+│   └── favicon.(optional)
+│
+├── src/
+│   ├── components/
+│   │   ├── Navigation.astro      
+│   │   └── Footer.astro          
+│   │
+│   ├── layouts/
+│   │   └── BaseLayout.astro      
+│   │
+│   ├── pages/
+│   │   ├── index.astro           
+│   │   ├── resume.astro          
+│   │   ├── projects.astro        
+│   │   └── contact.astro         
+│   │
+│   └── (optional: posts/)        
+│
+├── package.json
+├── tsconfig.json                 
+├── astro.config.mjs              
+└── README.md
+
 ```
 
 To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
